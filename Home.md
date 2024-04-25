@@ -2,29 +2,34 @@ Welcome to the Snailz wiki!
 
 <html>
 <body>
-Token:
-PLUS | + 
-MINUS | -
-TIMES | * 
-DIVIDE | /
-LPAREN | ( 
-RPAREN | )
-NAME | a-z or A-Z or 0-9 
-NUMBER | 0-9
-AND | && 
-OR | ||
-Sort | >> (BOGO sort) 
-Lbra | [
-Equal | = 
-Rbra | ]
-Com | ,
--- | --
-Quote | ‘ or “
-Peroid | .
-Scoln | ;
-Gr8r | >
-Les | <
-Mod | %
+Tokens:
+'PLUS', MINUS',
+'TIMES', 'DIVIDE',
+'LPAREN', 'RPAREN', 
+'NAME', 'NUMBER',
+'AND', 'OR',
+'GR8R', 'LBRA',
+'RBRA', 'COM',
+'COMPEQU', 'EQUALS',
+'LES', 'MOD',
+'SORT','NOT',
+'EXP','IF',
+'WHILE','FOR','ELSE'
+
+ Precedence:
+ ('nonassoc', 'GR8R', 'LES', 'COMPEQU')
+ ('left', 'AND', 'OR')
+ ('right', 'NOT')
+ ('left', 'PLUS', 'MINUS')
+ ('left', 'TIMES', 'DIVIDE')
+ ('right', 'EXP')
+ ('left', 'MOD')
+ ('right', 'UMINUS')
+ ('right', 'IF', 'ELSE', 'WHILE','FOR')
+ ('nonassoc', 'LBRA', 'RBRA')
+
+Keywords:
+'if', 'else', 'while', 'for'
 
 </b><!--EndFragment-->
 </body>
