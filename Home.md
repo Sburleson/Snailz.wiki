@@ -16,6 +16,7 @@ Tokens:
 'EXP','IF',
 'WHILE','FOR','ELSE'
 
+
  Precedence:
  ('nonassoc', 'GR8R', 'LES', 'COMPEQU')
  ('left', 'AND', 'OR')
@@ -27,6 +28,7 @@ Tokens:
  ('right', 'UMINUS')
  ('right', 'IF', 'ELSE', 'WHILE','FOR')
  ('nonassoc', 'LBRA', 'RBRA')
+
 
 Keywords:
 'if', 'else', 'while', 'for'
