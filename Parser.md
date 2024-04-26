@@ -1,8 +1,8 @@
-Parser Documentation
-Overview
+<h1>Parser Documentation<h1>
+<h2>Overview</h2>
 The parser provided is part of a language processor designed to interpret a custom language, which appears to be a mixture of Python-like syntax with additional constructs such as 'SNAIL', 'IF', 'ELSE', 'WHILE', and 'FOR'. The parser employs the PLY (Python Lex-Yacc) library for lexical analysis and parsing.
 
-Lexer
+<h2>Lexer</h2>
 The lexer is responsible for breaking input text into tokens. Tokens are the smallest units of language syntax. The lexer defines various regular expressions to match tokens like operators, identifiers, and literals. Each token is associated with a type (e.g., NAME, NUMBER, IF, WHILE) and possibly a value.
 
 Tokens: The lexer recognizes the following tokens:
