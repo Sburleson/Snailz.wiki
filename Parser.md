@@ -5,7 +5,8 @@ The parser provided is part of a language processor designed to interpret a cust
 <h2>Lexer</h2>
 The lexer is responsible for breaking input text into tokens. Tokens are the smallest units of language syntax. The lexer defines various regular expressions to match tokens like operators, identifiers, and literals. Each token is associated with a type (e.g., NAME, NUMBER, IF, WHILE) and possibly a value.
 
-Tokens: The lexer recognizes the following tokens:
+<h2>Tokens</h2>
+<h3>The lexer recognizes the following tokens:</h3>
 Arithmetic operators: PLUS, MINUS, TIMES, DIVIDE
 Parentheses: LPAREN, RPAREN
 Logical operators: AND, OR, NOT
@@ -17,12 +18,15 @@ List manipulation operator: SORT
 Identifiers: NAME
 Numeric literals: NUMBER
 Lexical Analysis: The lexer uses regular expressions to match tokens in the input text. If a token is recognized, it is passed to the parser for further processing.
-Parser
+
+<h2>Parser</h2>
 The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.
 
-Grammar Rules: The parser defines grammar rules using a combination of context-free grammar and Python functions. Each rule specifies how to recognize a specific language construct and how to represent it in the AST.
+<h2>Grammar Rules<h2> 
+The parser defines grammar rules using a combination of context-free grammar and Python functions. Each rule specifies how to recognize a specific language construct and how to represent it in the AST.
 Abstract Syntax Tree (AST): The AST consists of nodes representing different language constructs. Each node has a type corresponding to the construct it represents and may have children nodes and a value.
-ASTNode Class
+
+<h2>ASTNode Class</h2>
 The ASTNode class represents a node in the Abstract Syntax Tree. It has the following attributes:
 
 type: Represents the type of the construct (e.g., expression, statement, number).
