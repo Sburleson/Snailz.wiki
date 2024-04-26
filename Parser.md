@@ -7,17 +7,28 @@ The lexer is responsible for breaking input text into tokens. Tokens are the sma
 
 <h2>Tokens</h2>
 <h3>The lexer recognizes the following tokens:</h3>
-Arithmetic operators: PLUS, MINUS, TIMES, DIVIDE
-Parentheses: LPAREN, RPAREN
-Logical operators: AND, OR, NOT
-Comparison operators: GR8R, LES, COMPEQU
-Assignment and separation symbols: EQUALS, COM
-Modulus and exponentiation operators: MOD, EXP
-Control flow keywords: IF, WHILE, FOR, ELSE, SNAIL
-List manipulation operator: SORT
-Identifiers: NAME
-Numeric literals: NUMBER
-Lexical Analysis: The lexer uses regular expressions to match tokens in the input text. If a token is recognized, it is passed to the parser for further processing.
+<h4>Arithmetic operators:</h4>
+PLUS, MINUS, TIMES, DIVIDE
+<h4>Parentheses:</h4>
+LPAREN, RPAREN
+<h4>Logical operators:</h4>
+AND, OR, NOT
+<h4>Comparison operators:</h4>
+GR8R, LES, COMPEQU
+<h4>Assignment and separation symbols:</h4>
+EQUALS, COM
+<h4>Modulus and exponentiation operators:</h4>
+MOD, EXP
+<h4>Control flow keywords:</h4>
+IF, WHILE, FOR, ELSE, SNAIL
+<h4>List manipulation operator:</h4>
+SORT
+<h4>Identifiers:</h4>
+NAME
+<h4>Numeric literals:</h4>
+NUMBER
+<h4>Lexical Analysis:</h4>
+The lexer uses regular expressions to match tokens in the input text. If a token is recognized, it is passed to the parser for further processing.
 
 <h2>Parser</h2>
 The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.
