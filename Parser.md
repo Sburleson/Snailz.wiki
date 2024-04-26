@@ -22,7 +22,7 @@ Lexical Analysis: The lexer uses regular expressions to match tokens in the inpu
 <h2>Parser</h2>
 The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.
 
-<h2>Grammar Rules<h2> 
+<h2>Grammar Rules</h2> 
 The parser defines grammar rules using a combination of context-free grammar and Python functions. Each rule specifies how to recognize a specific language construct and how to represent it in the AST.
 Abstract Syntax Tree (AST): The AST consists of nodes representing different language constructs. Each node has a type corresponding to the construct it represents and may have children nodes and a value.
 
