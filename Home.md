@@ -81,3 +81,77 @@ Example Usage:
 </b><!--EndFragment-->
 </body>
 </html>
+
+<body>
+
+<h1>Snailz Language Syntax</h1>
+
+<h2>Data Types</h2>
+<p>Snailz language supports the following data types:</p>
+<ul>
+  <li><strong>Integer</strong>: Numeric values without decimal points.</li>
+  <li><strong>String</strong>: Sequence of characters enclosed in single or double quotes.</li>
+  <li><strong>List</strong>: Ordered collection of elements enclosed in square brackets.</li>
+</ul>
+
+<h2>Expressions</h2>
+<p>Expressions in Snailz language can include:</p>
+<ul>
+  <li><strong>Arithmetic Operations</strong>: Addition (+), Subtraction (-), Multiplication (*), Division (/), Modulo (%).</li>
+  <li><strong>Comparison Operations</strong>: Greater Than (>), Less Than (<), Equal To (==), Not Equal To (!=).</li>
+  <li><strong>Logical Operations</strong>: AND (&), OR (|), NOT (!).</li>
+  <li><strong>Function Calls</strong>: Invoking predefined or user-defined functions.</li>
+</ul>
+
+<h2>Statements</h2>
+<p>Snailz language supports various types of statements:</p>
+<ul>
+  <li><strong>Variable Assignment</strong>: Assigning a value to a variable using the equals sign (=).</li>
+  <li><strong>Conditional Statements</strong>: IF, ELSE, ELSE IF (supported in the form of IF-ELSE statements).</li>
+  <li><strong>Looping Statements</strong>: WHILE, FOR (iteration over a sequence).</li>
+  <li><strong>Control Flow Statements</strong>: BREAK, CONTINUE (used within loops).</li>
+</ul>
+
+<h2>Functions</h2>
+<p>Functions in Snailz language are defined using the following syntax:</p>
+<pre>
+<code>
+def function_name(parameter1, parameter2, ...):
+    # Function body
+    # Indentation is crucial in Snailz language
+    statement1
+    statement2
+    ...
+</code>
+</pre>
+<p>Functions can return values using the <code>return</code> statement.</p>
+
+<h2>Example Snippets</h2>
+<p>Here are some example snippets demonstrating the syntax:</p>
+<pre>
+<code>
+# Variable assignment
+x = 10
+name = "Snailz"
+
+# Conditional statement
+if x > 5:
+    print("x is greater than 5")
+else:
+    print("x is not greater than 5")
+
+# Looping statement
+while x > 0:
+    print(x)
+    x = x - 1
+
+# Function definition
+def greet(name):
+    return "Hello, " + name
+
+# Function call
+print(greet(name))
+</code>
+</pre>
+
+</body>
