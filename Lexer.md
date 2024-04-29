@@ -1,6 +1,3 @@
-<title>Lexer Generator Usage and Token Types</title>
-</head>
-<body>
 
 <h2>Lexer Generator Usage and Token Types</h2>
 
