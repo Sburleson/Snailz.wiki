@@ -1,6 +1,6 @@
 <h1>Parser Documentation<h1>
 <h2>Overview</h2>
-The parser provided is part of a language processor designed to interpret a custom language, which appears to be a mixture of Python-like syntax with additional constructs such as 'SNAIL', 'IF', 'ELSE', 'WHILE', and 'FOR'. The parser employs the PLY (Python Lex-Yacc) library for lexical analysis and parsing.
+The parser provided is part of a language processor designed to interpret a custom language, which appears to be a mixture of Python-like syntax with additional constructs such as 'SNAIL', 'IF', 'ELSE', 'WHILE', and 'FOR'. The parser employs the PLY (Python Lex-Yacc) library for lexical analysis and parsing. 
 
 <h2>Lexer</h2>
 The lexer is responsible for breaking input text into tokens. Tokens are the smallest units of language syntax. The lexer defines various regular expressions to match tokens like operators, identifiers, and literals. Each token is associated with a type (e.g., NAME, NUMBER, IF, WHILE) and possibly a value.
@@ -34,7 +34,7 @@ The lexer uses regular expressions to match tokens in the input text. If a token
 The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.
 
 <h2>Grammar Rules</h2> 
-The parser defines grammar rules using a combination of context-free grammar and Python functions. Each rule specifies how to recognize a specific language construct and how to represent it in the AST.
+The parser defines grammar rules using a combination of context-free grammar (CFG) and Python functions. Each rule specifies how to recognize a specific language construct and how to represent it in the AST.
 Abstract Syntax Tree (AST): The AST consists of nodes representing different language constructs. Each node has a type corresponding to the construct it represents and may have children nodes and a value.
 
 <h2>ASTNode Class</h2>
