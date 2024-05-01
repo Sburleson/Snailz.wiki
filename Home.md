@@ -92,6 +92,7 @@ Example Usage:
   <li><strong>Integer</strong>: Numeric values without decimal points.</li>
   <li><strong>String</strong>: Sequence of characters enclosed in single or double quotes.</li>
   <li><strong>List</strong>: Ordered collection of elements enclosed in square brackets.</li>
+  <li><strong>Boolean</strong>: True or False.</li>
 </ul>
 
 <h2>Expressions</h2>
