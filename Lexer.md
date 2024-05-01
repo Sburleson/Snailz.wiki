@@ -19,7 +19,7 @@
   <li><strong>Parentheses</strong>: LPAREN, RPAREN</li>
   <li><strong>Logical Operators</strong>: AND, OR</li>
   <li><strong>Comparison Operators</strong>: GR8R (Greater Than), LES (Less Than), COMPEQU (Equal To)</li>
-  <li><strong>Miscellaneous</strong>: LBRA (Left Square Bracket), RBRA (Right Square Bracket), COM (Comma), EQUALS (Assignment), MOD (Modulo), SORT</li>
+  <li><strong>Miscellaneous</strong>: LBRA (Left Square Bracket), RBRA (Right Square Bracket), COM (Comma), EQUALS (Assignment), MOD (Modulo), SORT,PRINT, STRING</li>
   <li><strong>Control Flow Keywords</strong>: IF, WHILE, FOR, ELSE</li>
   <li><strong>Custom Token</strong>: SNAIL</li>
 </ul>
