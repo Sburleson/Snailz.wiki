@@ -145,12 +145,10 @@ while x > 0:
     print(x)
     x = x - 1
 
-# Function definition
-def greet(name):
-    return "Hello, " + name
+# Printing
+var = 7
+ThereneverisaslowerpaceThansnailscompetinginarace(var)
 
-# Function call
-print(greet(name))
 </code>
 </pre>
 
