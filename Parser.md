@@ -6,7 +6,6 @@ The parser provided is part of a language processor designed to interpret a cust
 <h2>Parser</h2>
 The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.
 
-<body>
     <h1>Grammar Rules for Statements</h1>
 
     <h2>Assignment Statement</h2>
@@ -79,7 +78,6 @@ The parser analyzes the structure of the input text based on the sequence of tok
     <h2>Error Function</h2>
     <p><strong>Functionality:</strong> Prints an error message if there's a syntax error in the parsed data.</p>
 
-</body>
 <h2>Grammar Rules</h2> 
 The parser defines grammar rules using a combination of context-free grammar (CFG) and Python functions. Each rule specifies how to recognize a specific language construct and how to represent it in the AST.
 Abstract Syntax Tree (AST): The AST consists of nodes representing different language constructs. Each node has a type corresponding to the construct it represents and may have children nodes and a value.
