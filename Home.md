@@ -110,7 +110,6 @@ Example Usage:
   <li><strong>Variable Assignment</strong>: Assigning a value to a variable using the equals sign (=).</li>
   <li><strong>Conditional Statements</strong>: IF, ELSE, ELSE IF (supported in the form of IF-ELSE statements).</li>
   <li><strong>Looping Statements</strong>: WHILE, FOR (iteration over a sequence).</li>
-  <li><strong>Control Flow Statements</strong>: BREAK, CONTINUE (used within loops).</li>
 </ul>
 
 <h2>Functions</h2>
