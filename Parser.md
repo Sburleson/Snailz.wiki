@@ -5,7 +5,7 @@
     <h2>Parser</h2>
     <p>The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.</p>
 
-    <h1>Grammar Rules for Statements</h1>
+<h1>Grammar Rules for Statements</h1>
     <h2>Assignment Statement</h2>
     <p><strong>Syntax:</strong> NAME = expression</p>
     <p><strong>Functionality:</strong> Assigns the value of an expression to a variable.</p>
@@ -38,7 +38,7 @@
     <p><strong>Syntax:</strong> SNAIL</p>
     <p><strong>Functionality:</strong> Represents a unique action or operation (context-specific).</p>
 
-    <h1>Grammar Rules for Expressions</h1>
+<h1>Grammar Rules for Expressions</h1>
     <h2>Binary Operations</h2>
     <p><strong>Operators:</strong> +, -, *, /</p>
     <p><strong>Functionality:</strong> Performs arithmetic operations between two expressions.</p>
