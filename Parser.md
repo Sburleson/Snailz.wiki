@@ -1,5 +1,4 @@
-
-    <h1>Parser Documentation</h1>
+<h1>Parser Documentation</h1>
     <h2>Overview</h2>
     <p>The parser provided is part of a language processor designed to interpret a custom language, which appears to be a mixture of Python-like syntax with additional constructs such as 'SNAIL', 'IF', 'ELSE', 'WHILE', and 'FOR'. The parser employs the PLY (Python Lex-Yacc) library for lexical analysis and parsing.</p>
 
