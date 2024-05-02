@@ -1,9 +1,7 @@
 <h1>Parser Documentation</h1>
     <h2>Overview</h2>
     <p>The parser provided is part of a language processor designed to interpret a custom language, which appears to be a mixture of Python-like syntax with additional constructs such as 'SNAIL', 'IF', 'ELSE', 'WHILE', and 'FOR'. The parser employs the PLY (Python Lex-Yacc) library for lexical analysis and parsing.</p>
-
-    <h2>Parser</h2>
-    <p>The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.</p>
+<h2>Parser</h2><p>The parser analyzes the structure of the input text based on the sequence of tokens produced by the lexer. It constructs a hierarchical representation of the input, called an Abstract Syntax Tree (AST). The AST captures the syntactic structure of the program.</p>
 
 <h1>Grammar Rules for Statements</h1>
     <h2>Assignment Statement</h2>
