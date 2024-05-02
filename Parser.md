@@ -7,8 +7,8 @@
 
 <h1>Grammar Rules for Statements</h1>
     <h2>Assignment Statement</h2>
-    <p><strong>Syntax:</strong> NAME = expression
-    Functionality:</strong> Assigns the value of an expression to a variable.</p>
+    <p><strong>Syntax:</strong> NAME = expression</p>
+    <p><strong>Functionality:</strong> Assigns the value of an expression to a variable.</p>
 
     <h2>String Assignment</h2>
     <p><strong>Syntax:</strong> NAME = STRING</p>
